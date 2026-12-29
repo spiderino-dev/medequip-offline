@@ -1,0 +1,5 @@
+id,equipment_id,date,type,description,downtime_hours,parts,cost,technician
+w1,ex1,2026-03-12,corrective,Replaced inlet filter,36,Filter,12,Example
+w2,ex1,2026-07-01,preventive,Cleaning and flow check,2,,,Example
+w3,ex1,2026-09-20,corrective,Repaired power cable,12,Cable,5,Example
+w4,ex2,2026-11-05,corrective,Door seal leaking,120,Door seal,40,Example

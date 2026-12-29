@@ -1,0 +1,4 @@
+id,tag,name,category,manufacturer,model,serial,department,status,critical,install_date,pm_interval_months,last_pm,notes
+ex1,EX-001,Oxygen concentrator,Respiratory,Example Co,OC-5,SN100,Paediatrics,working,1,2025-01-15,6,2026-07-01,Fictional example
+ex2,EX-002,Autoclave,Sterilisation,Example Co,AC-20,SN200,Theatre,needs_repair,1,2024-06-01,12,2026-02-10,Fictional example
+ex3,EX-003,Patient monitor,Monitoring,Example Co,PM-1,SN300,Emergency,working,,2026-03-01,12,,Fictional example
